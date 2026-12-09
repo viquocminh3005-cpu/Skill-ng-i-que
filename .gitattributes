@@ -6,3 +6,4 @@ output/19-video-nguoi-que-giong-truong-giang-dot-4.zip filter=lfs diff=lfs merge
 output/ban-nguyen-van-dot-5/su-that-la-lung-45-nhung-dua-tre-hoang-da.mp4 filter=lfs diff=lfs merge=lfs -text
 output/ban-nguyen-van-dot-5/su-that-la-lung-34-tao-silic.mp4 filter=lfs diff=lfs merge=lfs -text
 output/18-video-nguoi-que-giong-truong-giang-dot-5.zip filter=lfs diff=lfs merge=lfs -text
+output/19-video-nguoi-que-giong-truong-giang-dot-5.zip filter=lfs diff=lfs merge=lfs -text
