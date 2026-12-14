@@ -17,3 +17,4 @@ output/2-video-nguoi-que-giong-truong-giang-dot-10.zip filter=lfs diff=lfs merge
 output/14-video-nguoi-que-giong-truong-giang-dot-10.zip filter=lfs diff=lfs merge=lfs -text
 output/5-video-nguoi-que-giong-truong-giang-dot-11.zip filter=lfs diff=lfs merge=lfs -text
 output/15-video-nguoi-que-giong-truong-giang-dot-11.zip filter=lfs diff=lfs merge=lfs -text
+output/8-video-nguoi-que-giong-truong-giang-dot-12.zip filter=lfs diff=lfs merge=lfs -text
